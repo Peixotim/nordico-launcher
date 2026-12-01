@@ -3,7 +3,7 @@
 **English** · [Português (Brasil)](README.pt-BR.md)
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
-![Platform](https://img.shields.io/badge/Android-14%2B-3DDC84)
+![Platform](https://img.shields.io/badge/Android-8%2B-3DDC84)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.4-7F52FF)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.09-4285F4)
 
@@ -121,7 +121,7 @@ The original HTML prototypes that defined the design live in
 | Typography | Inter / Inter Display (bundled) |
 | Icons | Material Symbols Rounded variable font, rendered by ligature |
 | Tests | JUnit 4, kotlinx-coroutines-test |
-| Min / target SDK | 34 / 34 (Android 14, matching the target head unit) |
+| Min / target SDK | 26 / 34 (Android 8+, so head units that report a newer Android than they run still install it) |
 
 ## Project structure
 
@@ -146,7 +146,7 @@ docs/
 ### Requirements
 - JDK 17 or newer
 - Android SDK with platform `android-37` and the command-line tools
-- An Android 14 (API 34) emulator image or a head unit
+- An Android 8+ emulator image (API 34 mimics the target head unit) or a head unit
 
 ### Build and test
 

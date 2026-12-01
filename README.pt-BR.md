@@ -3,7 +3,7 @@
 [English](README.md) · **Português (Brasil)**
 
 ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)
-![Plataforma](https://img.shields.io/badge/Android-14%2B-3DDC84)
+![Plataforma](https://img.shields.io/badge/Android-8%2B-3DDC84)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.4-7F52FF)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.09-4285F4)
 
@@ -121,7 +121,7 @@ abrem direto no navegador.
 | Tipografia | Inter / Inter Display (embutidas) |
 | Ícones | Fonte variável Material Symbols Rounded, desenhada por ligadura |
 | Testes | JUnit 4, kotlinx-coroutines-test |
-| SDK mínimo / alvo | 34 / 34 (Android 14, o mesmo da central) |
+| SDK mínimo / alvo | 26 / 34 (Android 8+, para instalar também em centrais que dizem rodar um Android mais novo do que rodam) |
 
 ## Estrutura do projeto
 
@@ -146,7 +146,7 @@ docs/
 ### Requisitos
 - JDK 17 ou mais novo
 - Android SDK com a plataforma `android-37` e as ferramentas de linha de comando
-- Uma imagem de emulador Android 14 (API 34) ou uma central multimídia
+- Uma imagem de emulador Android 8+ (a API 34 imita a central) ou uma central multimídia
 
 ### Build e testes
 
