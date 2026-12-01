@@ -6,6 +6,7 @@ import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothManager
 import android.content.Context
 import android.content.pm.PackageManager
+import android.os.Build
 import app.nordico.launcher.data.apps.AppsRepository
 import app.nordico.launcher.data.audio.VolumeRepository
 import app.nordico.launcher.data.location.LocationRepository
@@ -57,9 +58,10 @@ class AppContainer(context: Context) {
     /** Preenchido pela MainActivity: abre o pedido de permissão do Bluetooth. */
     var requestBluetoothPermission: () -> Unit = {}
 
-    /** `true` com a permissão BLUETOOTH_CONNECT concedida (Android 12+). */
+    /** `true` com a permissão BLUETOOTH_CONNECT concedida (Android 12+); antes disso a BLUETOOTH vem na instalação. */
     fun hasBluetoothPermission(): Boolean =
-        appContext.checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) == PackageManager.PERMISSION_GRANTED
+        Build.VERSION.SDK_INT < Build.VERSION_CODES.S ||
+            appContext.checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) == PackageManager.PERMISSION_GRANTED
 
     /** Pareados no Android. Vazio sem permissão ou sem Bluetooth; nesse caso o estado fica "sem adaptador". */
     @SuppressLint("MissingPermission")
